@@ -29,7 +29,7 @@ Overview: "AI in Embedded Systems is increasingly becoming part of our daily liv
 <img src="../images/perspectief.jpg" width="200" align="right">
 <h2 class="post-title">TACIT: Inclusive Technologies for
 Access and Social Participation</h2>
-<p> <i> co-PI </i><br>
+<p> <i> PI </i><br>
 Funded through NWO Perspectief<br>
 Project website: <a href="https://www.tudelft.nl/en/2024/ide/november/from-one-size-fits-all-to-design-for-social-inclusion" target="_blank"> https://www.tudelft.nl/en/2024/...</a> <br>
 Project duration: 2025-2030 <br>
