@@ -4,7 +4,7 @@ permalink: /research/
 title: Research
 ---
 
-My research interests revolve around AI robustness, a problem that is inherently technical and deeply social. The problem lies in between the  information space where computers typically operate and the social space where humans act and interact. Robust AI entails AI that can be reliably used by humans in social contexts; furthermore, it entails that human inclusion in computation must be a valuable approach (and perhaps a necessary approach to [AGI](#note) if anyhow possible :). 
+My research interests revolve around AI robustness, a problem that is inherently technical and deeply social. The problem lies in between the  information space where computers typically operate and the social space where humans act and interact. Robust AI entails AI that can be reliably used by humans in social contexts; further, it entails that human inclusion in computation must be a valuable approach (and perhaps a necessary approach to [AGI](#note) if anyhow possible :). 
 
 My research has focused on making AI more robust by developing methods that enable [human inclusion in computation](#overview). These include methods to support human workers and domain experts in [analysing model knowledge](#analysing), and to support users and other stakeholders in [assessing model behaviour](#assessing). Going further, I'm also interested in [understanding people](#humans), particularly social factors that influence the practice of developers and users around AI robustness, e.g., in debugging AI models and taking AI advice. 
 
@@ -62,7 +62,7 @@ My work has received many "best paper" awards/nominations:
 
 I promote important ideas around humans and AI in our research communities and actively serve the communities. 
 
-For activities related to human-cetered computing and robust AI, please check our AAAI Sympsium <a href="https://sites.google.com/view/bidirectionality2024/program">Bi-directionality in Human-AI Collaborative Systems</a> at Stanford, the <a href="https://sites.google.com/view/pgai2023/home">Personalized Generative AI</a> workshop with mostly researchers from industry (e.g., Amazon and Meta), and the <a href="https://hilworkshops.github.io/hil-dc2022/">Human-in-the-loop Data Curation</a> workshop with active participation from both academia and industry. 
+For activities related to human-cetered computing and robust AI, please check our Human-AI Teaming workshop (<a href="https://human-agent.co">human-agent.co</a>), AAAI Sympsium <a href="https://sites.google.com/view/bidirectionality2024/program">Bi-directionality in Human-AI Collaborative Systems</a> at Stanford, the <a href="https://sites.google.com/view/pgai2023/home">Personalized Generative AI</a> workshop with mostly researchers from industry (e.g., Amazon and Meta), and the <a href="https://hilworkshops.github.io/hil-dc2022/">Human-in-the-loop Data Curation</a> workshop with active participation from both academia and industry. 
 
 I regularly serve as an area chair or on the senior program committee of <a href="https://aclrollingreview.org">ACL Rolling Review (ARR)</a>, <a href="https://thewebconf.org">The Web Conference (WWW)</a> (received the "best reviewer" award in 2023), <a href="https://aaai.org/conference/aaai/">AAAI Conference on Artificial Intelligence (AAAI)</a>, and <a href="http://www.cikmconference.org">ACM Conference on Information and Knowledge Management (CIKM)</a>. I was a program chair for <a href="https://icwe2025.webengineering.org">the 25th International Conference on Web Engineering (ICWE)</a>. 
 
